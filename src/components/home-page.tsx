@@ -293,9 +293,9 @@ export default function HomePage() {
                     )}
       
                     {/* Program Name */}
-                    /*<h3 className="mt-4 text-2xl font-bold text-[#243D32]">
+						{/*<h3 className="mt-4 text-2xl font-bold text-[#243D32]">
                       {hi ? program.hi : program.en}
-                    </h3>*/
+						</h3>*/}
       
                     {/* Program Subtitle */}
                     {(hi ? program.titleHindi : program.title) && (
