@@ -7,11 +7,11 @@ export const metadata: Metadata = {
     process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"
   ),
   title: {
-    default: "Play School in Agam Kuan, Patna",
+    default: "Play School in Gulzarbagh, Patna",
     template: "%s | Your School Name",
   },
   description:
-    "Information about the planned play school in Agam Kuan, Patna.",
+    "Information about the planned play school in Gulzarbagh, Patna.",
 };
 
 export default function RootLayout({
