@@ -8,7 +8,7 @@ export const school = {
   city: "Patna",
   state: "Bihar",
   phone: "",
-  whatsapp: "",
+  whatsapp: "917004588801",
   email: "",
 };
 

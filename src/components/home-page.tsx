@@ -21,7 +21,7 @@ export default function HomePage() {
     navLearning: hi ? "सीखने का तरीका" : "Our Approach",
     navAbout: hi ? "हमारे बारे में" : "About Us",
     navContact: hi ? "संपर्क करें" : "Contact",
-    heroTag: hi ? "गुलजारबाग, पटना" : "GULZARBAGH, PATNA",
+    heroTag: hi ? "छोटे कदम, उज्ज्वल भविष्य" : "Little Steps, Bright Futures",
 
     heroTitle: hi
       ? "खेलें, सीखें और आत्मविश्वास के साथ आगे बढ़ें।"
@@ -58,7 +58,7 @@ export default function HomePage() {
       : "A new beginning for little learners",
 
     aboutText: hi
-      ? "हम अगाम कुआँ, पटना में एक प्ले स्कूल शुरू करने की योजना बना रहे हैं। स्कूल की जानकारी और प्रवेश संबंधी अपडेट के लिए हमसे संपर्क करें।"
+      ? "हम गुलजारबाग, पटना, में एक प्ले स्कूल शुरू करने की योजना बना रहे हैं। स्कूल की जानकारी और प्रवेश संबंधी अपडेट के लिए हमसे संपर्क करें।"
       : "We are planning to open a play school in Agam Kuan, Patna. Contact us for updates about the school and admission plans.",
 
     contactTitle: hi
@@ -106,6 +106,41 @@ export default function HomePage() {
         language={language}
         setLanguage={setLanguage}
       />
+      
+{/* Premium Admission Announcement */}
+<div className="relative overflow-hidden bg-gradient-to-r from-[#B91C1C] via-[#E11D48] to-[#B91C1C] px-4 py-3 shadow-lg">
+
+  <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-5 gap-y-3 md:justify-between">
+
+    {/* Announcement */}
+    <div className="flex items-center gap-3">
+      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/15 text-2xl">
+        📢
+      </span>
+
+      <div>
+        <p className="text-sm font-extrabold tracking-wider text-white md:text-lg">
+          {hi ? "प्रवेश शुरू!" : "ADMISSIONS OPEN!"}
+        </p>
+        <p className="text-xs text-white/90 md:text-sm">
+          {hi
+            ? "अपने बच्चे के उज्ज्वल भविष्य की शुरुआत करें।"
+            : "Give your child a bright beginning!"}
+        </p>
+      </div>
+    </div>
+
+    {/* Apply Now Link */}
+    <a
+  href="/registration"
+  className="inline-flex items-center gap-2 rounded-full bg-[#FFD700] px-6 py-3 text-sm font-extrabold text-[#243D32] shadow-lg transition hover:-translate-y-1 hover:bg-[#FFE66D]"
+>
+  {hi ? "अभी पंजीकरण करें" : "Register Now"}
+  <span>→</span>
+</a>
+
+  </div>
+</div>
 
       {/* Hero Section */}
       <section
@@ -114,7 +149,7 @@ export default function HomePage() {
       >
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 py-16 md:grid-cols-2 md:py-5">
           <div>
-            <p className="mb-5 inline-flex rounded-full bg-[#E9EDD9] px-4 py-2 text-xs font-bold uppercase tracking-[0.16em] text-[#435C38]">
+            <p className="mb-5 inline-flex rounded-full bg-[#FFC000] px-4 py-2 text-xs font-bold uppercase tracking-[0.16em] text-[#435C38]">
               {content.heroTag}
             </p>
 
@@ -122,7 +157,7 @@ export default function HomePage() {
               {content.heroTitle}
             </h1>
 
-            <p className="mt-6 max-w-xl text-base leading-8 text-[#647066] md:text-lg">
+            <p className="mt-6 max-w-xl text-base leading-8 text-black md:text-lg">
               {content.heroText}
             </p>
 
@@ -189,13 +224,13 @@ export default function HomePage() {
 	  		  : "A joyful beginning for every little learner"}
 	  	  </h2>
 	  
-	  	  <p className="mt-6 text-base leading-8 text-[#647066]">
+	  	  <p className="mt-6 text-base leading-8 text-black">
 	  		{hi
-	  		  ? "हम अगाम कुआँ, पटना में एक प्ले स्कूल शुरू करने की योजना बना रहे हैं, जहाँ बच्चों को खेल, खोज, कहानियों और रचनात्मक गतिविधियों के माध्यम से सीखने के अवसर मिलें।"
-	  		  : "We are planning to establish a play school in Agam Kuan, Patna, where little learners can explore the world through play, stories, discovery and creative activities."}
+	  		  ? "हम गुलजारबाग, पटना, में एक प्ले स्कूल शुरू करने की योजना बना रहे हैं, जहाँ बच्चों को खेल, खोज, कहानियों और रचनात्मक गतिविधियों के माध्यम से सीखने के अवसर मिलें।"
+	  		  : "We are planning to establish a play school in Gulzarbagh, Patna, where little learners can explore the world through play, stories, discovery and creative activities."}
 	  	  </p>
 	  
-	  	  <p className="mt-4 text-base leading-8 text-[#647066]">
+	  	  <p className="mt-4 text-base leading-8 text-black">
 	  		{hi
 	  		  ? "हमारा उद्देश्य बच्चों के लिए एक स्वागतपूर्ण वातावरण तैयार करना है, जहाँ वे सवाल पूछ सकें, अपनी कल्पनाशक्ति का उपयोग कर सकें और आत्मविश्वास के साथ आगे बढ़ें।"
 	  		  : "Our aim is to create a welcoming environment where children can ask questions, express their creativity, discover new interests and grow in confidence."}
@@ -446,52 +481,91 @@ export default function HomePage() {
 
 
 
+      
       {/* Contact Section */}
       <section
         id="contact"
         className="scroll-mt-24 px-5 py-16 md:py-20"
       >
-        <div className="mx-auto max-w-5xl rounded-[2rem] bg-[#315A43] px-6 py-12 text-center text-white md:px-12 md:py-16">
-          <p className="text-sm font-bold uppercase tracking-[0.15em] text-[#E1E9CB]">
-            {hi ? "संपर्क" : "GET IN TOUCH"}
+        <div className="mx-auto max-w-5xl rounded-[2rem] bg-[#315A43] px-6 py-12 text-center text-white shadow-xl md:px-12 md:py-16">
+
+          <p className="text-sm font-bold uppercase tracking-[0.15em] text-[#FFD700]">
+            {hi ? "संपर्क करें" : "GET IN TOUCH"}
           </p>
 
           <h2 className="mt-3 text-3xl font-bold md:text-4xl">
             {content.contactTitle}
           </h2>
 
-          <p className="mx-auto mt-4 max-w-xl leading-7 text-white/80">
+          <p className="mx-auto mt-4 max-w-xl leading-7 text-white/90">
             {content.contactText}
           </p>
 
-          <p className="mt-6 text-sm text-white/80">
-            {school.locality}, {school.city}, {school.state}
+          {/* School Address */}
+          <div className="mt-7 flex items-center justify-center gap-2 text-sm leading-7 text-white/90">
+            <span className="text-xl">📍</span>
+            <p>
+              H.N-33, Navneet Nagar, Kamaldah Path,
+              Gulzarbagh, Patna, Bihar
+            </p>
+          </div>
+
+          {/* Contact Buttons */}
+          {school.whatsapp && (
+            <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
+
+              {/* WhatsApp Enquiry */}
+              <a
+                href={`https://wa.me/${school.whatsapp}?text=${encodeURIComponent(
+                  hi
+                    ? "नमस्ते, मुझे Little Fingers Kids School में प्रवेश के बारे में जानकारी चाहिए।"
+                    : "Hello, I would like to enquire about admission at Little Fingers Kids School."
+                )}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#25D366] px-8 py-4 text-sm font-bold text-white shadow-md transition-all duration-300 hover:-translate-y-1 hover:bg-[#1DA851] hover:shadow-lg sm:w-auto"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  className="h-5 w-5"
+                >
+                  <path d="M20.52 3.48A11.78 11.78 0 0012.06 0C5.55 0 .25 5.3.25 11.81c0 2.08.55 4.11 1.59 5.9L0 24l6.45-1.69a11.78 11.78 0 005.61 1.42h.01c6.51 0 11.81-5.3 11.81-11.81 0-3.15-1.23-6.11-3.36-8.44zM12.07 21.7a9.83 9.83 0 01-5.01-1.37l-.36-.21-3.83 1 1.02-3.73-.23-.38a9.83 9.83 0 01-1.51-5.2c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.98 2.9a9.84 9.84 0 012.9 6.99c0 5.45-4.44 9.89-9.86 9.89z" />
+                </svg>
+
+                {hi ? "WhatsApp पर पूछताछ करें" : "WhatsApp Enquiry"}
+              </a>
+
+              {/* Call Now */}
+              <a
+                href={`tel:+${school.whatsapp}`}
+                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#FFD700] px-8 py-4 text-sm font-bold text-[#243D32] shadow-md transition-all duration-300 hover:-translate-y-1 hover:bg-[#FFC000] hover:shadow-lg sm:w-auto"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  className="h-5 w-5"
+                >
+                  <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z" />
+                </svg>
+
+                {hi ? "अभी कॉल करें" : "Call Now"}
+              </a>
+
+            </div>
+          )}
+
+          <p className="mt-7 text-xs text-white/60">
+            {hi
+              ? "हमसे संपर्क करें, हमें आपकी सहायता करके खुशी होगी।"
+              : "We would be happy to assist you with your enquiries."}
           </p>
 
-          {school.whatsapp ? (
-            <a
-              href={`https://wa.me/${school.whatsapp}?text=${encodeURIComponent(
-                hi
-                  ? "नमस्ते, मुझे प्रवेश के बारे में जानकारी चाहिए।"
-                  : "Hello, I would like to enquire about admission."
-              )}`}
-              target="_blank"
-              rel="noreferrer"
-              className="mt-7 inline-flex rounded-full bg-white px-6 py-4 text-sm font-bold text-[#315A43] transition hover:bg-[#E9EDD9]"
-            >
-              {hi
-                ? "WhatsApp पर पूछताछ करें"
-                : "Enquire on WhatsApp"}
-            </a>
-          ) : (
-            <p className="mt-7 text-sm text-white/80">
-              {hi
-                ? "स्कूल का संपर्क नंबर तय होने पर WhatsApp पूछताछ जोड़ी जाएगी।"
-                : "WhatsApp enquiries will be enabled once the school number is confirmed."}
-            </p>
-          )}
         </div>
       </section>
+
 
       {/* Reusable Footer */}
       <Footer
